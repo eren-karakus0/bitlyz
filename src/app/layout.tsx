@@ -1,0 +1,1 @@
+import "./globals.css";export const metadata={title:"Bitlyz | Coin Dashboard",description:"Kripto paralar için sade, profesyonel karar destek dashboard'u."};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="tr"><body><div className="container">{children}</div></body></html>;}

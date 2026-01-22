@@ -1,0 +1,1 @@
+// Segment price chart component (green/red directional)
